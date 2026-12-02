@@ -23,40 +23,58 @@ Live site: https://ragunathapoorva.github.io/Book-shopify/
 
 Features
 Area	Description
+
 Navigation	Sticky header with smooth-scroll links to Home, Featured, Arrivals, Reviews and Blogs
+
 Authentication UI	Sign-in form with remember-me, forgot-password and create-account flows
+
 Hero Section	Promotional banner (up to 25% off) with a book showcase and call-to-action
+
 Service Highlights	Worldwide delivery, secure payment and 24/7 support
+
 Featured Books	Eight curated titles showing discounted and original prices, each linking to its own purchase page
+
 New Arrivals	Grid of recently added books with offer pricing
+
 Deal of the Day	Promotional banner with offers up to 50%
+
 Customer Reviews	Testimonial cards from customers
-Blog	Reading-focused articles such as book recommendations and building a personal library
+
+Blog	Reading-focused articles such as book recommendations and building a personal library 
+
 Footer	Store locations, quick links, account links and contact information
+
 Responsive Design	Adapts to desktop, tablet and mobile viewports
+
 Pages
+
 File	Purpose
+
 index.html	Landing page with all main sections
+
 account.html	Account creation page
+
 forgot.html	Password recovery page
+
 buy1.html to buy8.html	Purchase pages for individual books
+
 scv.html	Additional page linked from the header
+
 Tech Stack
+
 Markup: HTML5
+
 Styling: CSS3
+
 Scripting: JavaScript
+
 Hosting: GitHub Pages
+
 Project Structure
-text
-Book-shopify/
-├── image/            # Book covers, banners, reviewer photos, blog images
-├── index.html        # Home page
-├── account.html      # Account creation
-├── forgot.html       # Password recovery
-├── buy1.html         # Purchase pages (buy1 to buy8)
-├── scv.html          # Additional page
-└── README.md
+
+
 Getting Started
+
 Prerequisites
 
 A modern web browser
