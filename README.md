@@ -80,13 +80,23 @@ Push the project to a GitHub repository.
 Open Settings → Pages.
 Under Source, select the main branch and the / (root) folder.
 Save. The site will be available at https://<username>.github.io/Book-shopify/.
+
 Roadmap
 [ ] Functional shopping cart and checkout
+
 [ ] Backend authentication and user accounts
+
 [ ] Payment gateway integration
+
 [ ] Search and category filtering
+
 [ ] Database-driven product catalog
+
 [ ] Order history and wishlist
+
+
+
+
 Author
 
 Ragunath
