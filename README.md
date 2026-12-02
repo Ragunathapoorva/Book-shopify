@@ -58,11 +58,17 @@ Book-shopify/
 └── README.md
 Getting Started
 Prerequisites
+
 A modern web browser
+
 Git (optional, for cloning)
+
 Run Locally
+
 bash
+
 # Clone the repository
+
 git clone https://github.com/RagunathApoorva/Book-shopify.git
 
 # Navigate into the project
@@ -77,8 +83,11 @@ Deployment
 The site is deployed with GitHub Pages:
 
 Push the project to a GitHub repository.
+
 Open Settings → Pages.
+
 Under Source, select the main branch and the / (root) folder.
+
 Save. The site will be available at https://<username>.github.io/Book-shopify/.
 
 Roadmap
