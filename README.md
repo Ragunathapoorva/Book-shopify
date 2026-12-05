@@ -1,5 +1,5 @@
-Book-Shopify
-
+# Book-Shopify 
+# client demo project to rithanya
 A responsive, front-end online bookstore built with HTML, CSS and JavaScript and deployed on GitHub Pages.
 
 Live Demo Show Image Show Image Show Image Show Image
@@ -124,7 +124,7 @@ Roadmap
 
 
 
-Author
+Author Ragunath Suresh
 
 Ragunath
 
